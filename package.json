@@ -1,0 +1,9 @@
+{
+  "name": "aaditya-enterprise-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static frontend website for AADITYA ENTERPRISE",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
