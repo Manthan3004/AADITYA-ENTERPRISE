@@ -1,5 +1,10 @@
 node_modules/
+.next/
+out/
 .env
-npm-debug.log
-dist/
+.env.local
+data/inquiries.json
+npm-debug.log*
 .DS_Store
+*.tsbuildinfo
+next-env.d.ts
